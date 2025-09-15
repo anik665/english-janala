@@ -1,0 +1,14 @@
+body{
+      font-family: "Poppins", sans-serif;
+} 
+.bangla-font{
+      font-family: "Hind Siliguri", sans-serif;
+}
+
+.validator-hint{
+    margin-bottom: 0px;
+}
+.active{
+      background-color: #422AD5;
+      color:white
+}
