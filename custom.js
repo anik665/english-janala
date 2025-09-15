@@ -7,6 +7,15 @@ const showSpan = (arr) => {
 
 
 }
+
+//pronounceation
+ 
+function pronounceWord(word) {
+      const utterance = new SpeechSynthesisUtterance(word);
+      utterance.lang = 'en-EN'; // Japanese
+      window.speechSynthesis.speak(utterance);
+    }
+
 const manageSpinner = (status) => {
     if (status == true) {
         document.getElementById('spinner').classList.remove('hidden')
@@ -117,7 +126,7 @@ const displayWord = (word) => {
                 <h2 class="text-2xl font-bold text-gray-500">${words.meaning ? words.meaning : 'Nothing word find'}/${words.pronunciation ? words.pronunciation : 'nothing find any  pronunciation'}</h2>
                 <div class="mt-8 flex justify-between ">
                    <button  onclick="loadwordDetails(${words.id})" class=" "> <i class="fa-solid fa-circle-info"></i></button>
-                    <button class=""><i class="fa-solid fa-volume-high"></i></button>
+                    <button onclick="pronounceWord('${words.word}')" class=""><i class="fa-solid fa-volume-high"></i></button>
                 </div>
 
 
